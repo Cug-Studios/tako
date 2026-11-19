@@ -8,10 +8,11 @@ class WebAPI
 {
   static var api:Dynamic;
 
-  public static function load(onLoad:()->Void):Void
+  public static function load(onLoad:() -> Void):Void
   {
     var config:Dynamic = {
-      onRuntimeInitialized: () -> {
+      onRuntimeInitialized: () ->
+      {
         WebAPI.api = untyped Browser.window.Module;
         onLoad();
       }
@@ -26,7 +27,8 @@ class WebAPI
 
   public static function test():Void
   {
-    if (api == null) throw 'dude whats ur issue';
+    if (api == null)
+      throw 'dude whats ur issue';
     api.test();
   }
 }
