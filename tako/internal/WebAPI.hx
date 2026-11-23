@@ -1,5 +1,6 @@
 package tako.internal;
 
+#if js
 import js.html.ScriptElement;
 import js.Browser;
 import js.Syntax;
@@ -32,3 +33,4 @@ class WebAPI
     api.test();
   }
 }
+#end
