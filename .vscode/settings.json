@@ -1,4 +1,5 @@
 {
+  "cmake.useCMakePresets": "never",
   "cmake.sourceDirectory": "${workspaceFolder}/project",
   "cmake.buildDirectory": "${workspaceFolder}/project/build-intellisense",
   "cmake.generator": "Ninja",
