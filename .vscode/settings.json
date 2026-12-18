@@ -1,0 +1,11 @@
+{
+  "cmake.sourceDirectory": "${workspaceFolder}/project",
+  "cmake.buildDirectory": "${workspaceFolder}/project/build-intellisense",
+  "cmake.generator": "Ninja",
+  "cmake.configureArgs": [
+    "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON"
+  ],
+  "clangd.arguments": [
+    "--compile-commands-dir=${workspaceFolder}/project/build-intellisense"
+  ]
+}

@@ -1,13 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xml>
   <pragma once="true" />
+  <set name="LIBRARY_SUFFIX" value="-debug" if="debug" />
+  <set name="LIBRARY_SUFFIX" value="" if="!debug" />
 
   <files id="haxe">
     <compilerflag value="-I${haxelib:tako}/project/include" />
   </files>
 
   <target id="haxe">
-    <!-- TODO: Target the debug library when targeting debug -->
-    <lib name="${haxelib:tako}/build/windows/tako.lib" if="windows" />
+    <lib name="${haxelib:tako}/build/windows/tako${LIBRARY_SUFFIX}.lib" if="windows" />
   </target>
+
+  <copyFile name="tako${LIBRARY_SUFFIX}.dll" from="${haxelib:tako}/build/windows" if="windows" />
 </xml>
